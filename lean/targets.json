@@ -24,6 +24,30 @@
           "value": "证明这一猜想将确定原文按奇偶性分类后尚未解决的一类奇数阶循环图的偶圈分解指数。"
         }
       },
+      "review": {
+        "boundary_cases": "There are too few steps below half the order for orders one and three. At order five only the complete graph fits, and it is excluded. Zero palettes and unused colors are handled by the finite color function.",
+        "correspondence": {
+          "conclusion": "The target requires a decomposition in a palette one larger than half the degree and denies every smaller palette for the same graph.",
+          "correspondence": "The signed steps give precisely the required degree. The least-size predicate gives the paper’s exact index. The known complete graph obstruction is preserved as the reason for the explicit exclusion.",
+          "definitions": "The paper’s residue steps, simple even cycles, edge partition and vertex-disjoint color classes correspond to the finite adjacency, cyclic vertex lists, edge coverage and uniqueness, and equality-of-color conditions.",
+          "hypotheses": "The target keeps the universal positive parameter, odd order, simple circulant presentation, connectedness and exclusion of the complete graph on five vertices.",
+          "reviewer": "site-review-v0WGkFWo_a3F_eivkJLaHAsgTHKHQ7E4X0ZDrEK-2Cw",
+          "scope": "The open obligation is the full universal Conjecture Five. The related degree-four and degree-six existence questions in Section Four, and the proved families in Section Eight, have different scopes.",
+          "source_statement": "Diko and Mazák, Even cycle decompositions of small regular graphs, first arXiv version, Section Eight, page thirteen, Conjecture Five. The exception is proved on page twelve and the index is defined on pages one and two."
+        },
+        "dependencies": "Section One supplies the definitions and lower bound, Section Seven proves the exception, and Section Eight supplies the circulant convention and conjecture. The Lean target imports Mathlib and defines its decomposition predicate internally.",
+        "domains": "The positive parameter and finite order use natural numbers. Vertices are standard residue representatives, steps are positive integers below half the order, and the cycle and palette indices are finite.",
+        "evidence": {
+          "audit_sha256": "7c9e763f37f0192fefdaa885fcf218e83147a96c6c142576629dc3756284bf6f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7298eab2af8d2aaeb6789ba24504e2a8c6302a37a3d015fb81b71065e0af97c9"
+        },
+        "nonvacuity": "The circulant of order seven with steps one and two meets the graph assumptions, including connectedness from step one. The target requires actual decomposition witnesses on this and all other qualifying graphs.",
+        "preparer": "site-publication-d2e01c3305bbbe5011a0b9a6665bba14b1708ec8",
+        "reviewer": "site-review-v0WGkFWo_a3F_eivkJLaHAsgTHKHQ7E4X0ZDrEK-2Cw",
+        "source_sha256": "0f8ed3126674d02ddf5035b0f2aaa53ccc577e9c6ee59a1162bc2ce0f532c36d",
+        "target_digest": "7e15233a84c0bc12f85fa5942e4663639fe74c5552fe38ce2da92dce84f25785"
+      },
       "source": {
         "authors": [
           "Alex Diko",
@@ -35,7 +59,7 @@
         "revision": "d2e01c3305bbbe5011a0b9a6665bba14b1708ec8",
         "sha256": "0f8ed3126674d02ddf5035b0f2aaa53ccc577e9c6ee59a1162bc2ce0f532c36d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7e15233a84c0bc12f85fa5942e4663639fe74c5552fe38ce2da92dce84f25785"
     }
   }
