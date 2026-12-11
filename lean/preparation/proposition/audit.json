@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least positive parameter is included. Orders one and three supply too few steps. Order five is exactly the complete graph exception within this class.",
+      "clause": "universal-graph-class",
+      "conclusion": "Every member of the class is subject to the same exact index assertion, with the index given by twice the degree parameter plus one.",
+      "definitions": "The natural number parameter with strict positivity covers exactly the positive integer parameters in the paper. A simple graph on the finite vertex type describes each finite graph of the stated kind up to relabeling.",
+      "dependencies": "Section Eight gives the circulant convention. The equivalence between its labeled presentation and the quantified graph uses the displayed adjacency relation.",
+      "hypotheses": "Odd order, connectedness, simplicity and the complete graph exception are explicit. The positive distinct half-order steps enforce the required degree through the adjacency equivalence.",
+      "nonvacuity": "The order seven circulant with steps one and two satisfies the premises. Step one alone supplies a spanning cycle for connectedness.",
+      "quantifiers": "The parameter and the graph are universally quantified. For each positive degree parameter, the claim covers every admissible order, step list and graph.",
+      "scope_and_credit": "Section Eight, page thirteen, Conjecture Five is the independent universal assertion of Alex Diko and Ján Mazák.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No step reaches a half-turn and no step is zero. If a step met the negative of another, their positive sum would be strictly smaller than the order, so the two signs do not duplicate neighbors.",
+      "clause": "circulant-presentation",
+      "conclusion": "The equivalence fixes all edges of the circulant. All signed steps are distinct and nonzero modulo the order, giving four times the parameter many neighbors.",
+      "definitions": "The finite vertex type gives the standard residue representatives. Addition in one direction or the reverse direction implements the two signs, and strict monotonicity gives the paper’s ordered list.",
+      "dependencies": "The paragraph opening Section Eight gives this presentation and gives a greatest common divisor criterion equivalent to connectedness. The target uses graph connectedness itself.",
+      "hypotheses": "Each step is positive and doubling it gives a number strictly smaller than the order. Connectedness is imposed directly, as required by the conjecture.",
+      "nonvacuity": "At order seven, the two steps one and two are strictly increasing and positive and both are below half the order.",
+      "quantifiers": "Every step index ranges over precisely twice the degree parameter, and the adjacency equivalence holds for every pair of vertices. The step in the adjacency test is existential.",
+      "scope_and_credit": "The convention is that of Diko and Mazák in Section Eight, page thirteen. No extra generator-by-generator invertibility condition is imposed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A simple graph on five vertices has no even cycle longer than four. The complete graph’s ten edges cannot be partitioned into cycles of length four.",
+      "clause": "complete-graph-exception",
+      "conclusion": "The exception sentence reports the already established nonexistence of an even cycle decomposition for the excluded graph. The open assertion concerns the remaining graphs.",
+      "definitions": "At order five there are only the steps one and two. Positivity of the parameter and distinct steps force both of those steps and degree four, making the graph complete.",
+      "dependencies": "Section Seven, page twelve, immediately before Proposition Sixteen supplies the edge count obstruction, and Conjecture Five refers back to that exception.",
+      "hypotheses": "The target excludes order five in the odd-order class. Since every graph of that order in the class is complete, the order condition removes exactly the stated exception.",
+      "nonvacuity": "The exception would meet the structural assumptions with parameter one and steps one and two. Leaving it inside the assertion would require a decomposition of a graph known to lack one.",
+      "quantifiers": "The exclusion applies uniformly to the universal graph clause. Under all the other hypotheses, the only excluded graphs are relabelings of the complete graph on five vertices.",
+      "scope_and_credit": "Diko and Mazák establish the exception in Section Seven. The frozen manuscript preserves the fact, and the Lean hypothesis delimits the open obligation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Wraparound includes the closing edge. Injectivity and length at least four preclude the same undirected edge occurring twice within one cycle.",
+      "clause": "even-cycle-edge-partition",
+      "conclusion": "The adjacency equivalence says exactly that the cycle edges cover the graph edges and contain no extra edges. The edge uniqueness clause assigns each edge to just one cycle.",
+      "definitions": "An injective cyclic list of even length at least four encodes a simple even cycle. Modular succession closes the cycle, with either order of endpoints describing the same undirected edge.",
+      "dependencies": "Section One, pages one and two, defines the edge partition. Its permission for length-two cycles in multigraphs is inapplicable to the simple graphs in Conjecture Five.",
+      "hypotheses": "Simplicity rules out loops and parallel edges. The lower bound of four on cycle length is precisely the smallest even length of a cycle in a simple graph.",
+      "nonvacuity": "The family can represent a four-cycle with four distinct vertices. The graph premises give positive degree, so an empty family cannot pass the adjacency equivalence.",
+      "quantifiers": "The finite family ranges over all its cycles. Every pair of vertices is checked for edge coverage, and every pair of cycle indices is checked for edge uniqueness.",
+      "scope_and_credit": "This clause identifies the definition from Diko and Mazák. The alternate edge coloring criterion in Proposition Two supplies an equivalent characterization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The size-zero palette cannot color any nonempty family, and the positive-degree graph forces a nonempty family. A positive palette can include empty color classes.",
+      "clause": "palette-and-vertex-disjointness",
+      "conclusion": "A witness is a valid coloring of an even cycle decomposition by a palette of the indicated size. The color function need not reach every color.",
+      "definitions": "The color function takes values in the finite set whose size is the palette size. Disjointness states that all vertices of one equally colored cycle differ from all vertices of the other.",
+      "dependencies": "Section One, page two, defines a palette by its available classes and explicitly allows unused classes.",
+      "hypotheses": "Vertex disjointness is imposed on distinct cycles in the same color class. Different colors may meet at vertices, while their edges still satisfy the partition clause.",
+      "nonvacuity": "The coloring requirement allows two vertex-disjoint cycles to share a color. Each cycle in a decomposition can also receive its own color in a large enough palette.",
+      "quantifiers": "For a proposed palette size, a coloring exists for the entire chosen cycle family. Every distinct pair of equally colored cycles is checked across all their vertex positions.",
+      "scope_and_credit": "This is the palette convention in the original paper. The index counts cycle color classes and thus differs from the number of alternating edge colors used in Proposition Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the parameter is one, the assertion asks for a three-color decomposition and rules out every size below three, including zero.",
+      "clause": "exact-minimum",
+      "conclusion": "The least feasible size is exactly twice the parameter plus one, and not just bounded from above or from below by that number.",
+      "definitions": "The conjunction of feasibility and exclusion of every smaller size is precisely the definition of the least feasible palette size for that graph.",
+      "dependencies": "Proposition Four on page two and Proposition Eighteen on page thirteen supply the lower bound. The open part is the universal feasible palette at that size.",
+      "hypotheses": "All the graph hypotheses apply to both conjuncts. The first asserts existence, so the target cannot hold merely by an infinite index or by exclusion of small palettes.",
+      "nonvacuity": "The permitted odd-order circulants form a nonempty class, and the existence conjunct has to produce a witness for every one of them.",
+      "quantifiers": "Each admissible graph must admit a palette of the stated size, and every smaller natural-number size is quantified and excluded for that same graph.",
+      "scope_and_credit": "The exact-index assertion is Conjecture Five. The partial constructions and sufficient conditions in the rest of Section Eight do not decide the universal conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The complete graph exception has infinite index by the already established edge count obstruction. The Lean statement excludes that graph by its order.",
+      "clause": "infinite-index-convention",
+      "conclusion": "Requiring a decomposition at the proposed finite size excludes the infinite-index case from the asserted conclusion on admissible graphs.",
+      "definitions": "The predicate describes finite palettes. The infinite index convention is represented semantically by failure of that predicate at every finite size.",
+      "dependencies": "Section One, page two, defines infinite index in the absence of an even cycle decomposition. This convention does not require an extended numeric return type in the target.",
+      "hypotheses": "The graph is finite. If it has any even cycle decomposition, its finitely many cycles can each receive a distinct color, so at least one finite palette is feasible.",
+      "nonvacuity": "A graph can fail the index assertion by lacking every decomposition or by having a different finite minimum. The two-conjunct target keeps both possibilities meaningful.",
+      "quantifiers": "The no-decomposition convention concerns the absence of every finite palette for the same finite graph. The predicate accepts an arbitrary natural-number palette.",
+      "scope_and_credit": "The convention and the nonexistence result for the five-vertex complete graph are both credited to Diko and Mazák in the frozen reading.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7298eab2af8d2aaeb6789ba24504e2a8c6302a37a3d015fb81b71065e0af97c9",
+  "repository": "lean4human/L4H-20261211-101748-3AA1-OddOrderCirculantEvenCycleDecompositionIndex",
+  "reviewer_operation": "site-review-v0WGkFWo_a3F_eivkJLaHAsgTHKHQ7E4X0ZDrEK-2Cw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript contains the complete open assertion of Conjecture Five and its already-proved exception. The Lean implication ranges over every positively parameterized connected simple odd-order circulant with twice the parameter many strictly ordered positive steps below half the order. The step adjacency equivalence fixes both signed shifts and hence the required degree. The five-vertex exclusion removes exactly the complete graph for which Section Seven proves that no decomposition exists. The indexed cyclic lists, edge coverage and uniqueness clauses, and same-color vertex disjointness recover the decomposition and palette definitions from Section One. A feasible palette at the stated size together with infeasibility at every smaller size expresses the precise finite minimum. The paper’s lower bound and its partial constructions have their original scope, and the separate Section Four degree-six witness has no bearing on this universal claim.",
+  "source_digest": "0f8ed3126674d02ddf5035b0f2aaa53ccc577e9c6ee59a1162bc2ce0f532c36d",
+  "target_id": "proposition"
+}
