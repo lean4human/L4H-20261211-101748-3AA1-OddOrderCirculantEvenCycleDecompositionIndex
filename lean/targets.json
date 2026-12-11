@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-101748-3AA1-OddOrderCirculantEvenCycleDecompositionIndex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer \\(r\\ge 1\\), every finite connected simple \\(4r\\)-regular circulant graph of odd order other than the complete graph \\(K_5\\) has even cycle decomposition index \\(2r+1\\). The exceptional graph \\(K_5\\) has no even cycle decomposition.",
+          "title": "Diko and Mazák’s conjecture on the even cycle decomposition index of odd-order circulant graphs",
+          "value": "A proof would determine the exact even cycle decomposition index in the remaining odd-order case of the paper’s classification of circulant graphs by parity."
+        },
+        "zh": {
+          "statement": "对每个整数 \\(r\\ge 1\\)，除完全图 \\(K_5\\) 外，每个奇数阶的有限连通简单 \\(4r\\) 正则循环图的偶圈分解指数都恰为 \\(2r+1\\)。例外图 \\(K_5\\) 没有偶圈分解。",
+          "title": "Diko 与 Mazák 关于奇数阶循环图的偶圈分解指数猜想",
+          "value": "证明这一猜想将确定原文按奇偶性分类后尚未解决的一类奇数阶循环图的偶圈分解指数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alex Diko",
+          "Ján Mazák"
+        ],
+        "locator": "Section Eight, Conjecture Five, page thirteen.",
+        "path": "README.md",
+        "prior_credit": "Alex Diko and Ján Mazák posed the conjecture in the first version of their paper. Their introduction proves the odd-order lower bound, and Section Seven proves that the complete graph on five vertices has no even cycle decomposition.",
+        "revision": "d2e01c3305bbbe5011a0b9a6665bba14b1708ec8",
+        "sha256": "0f8ed3126674d02ddf5035b0f2aaa53ccc577e9c6ee59a1162bc2ce0f532c36d"
+      },
+      "state": "preparing",
+      "target_digest": "7e15233a84c0bc12f85fa5942e4663639fe74c5552fe38ce2da92dce84f25785"
+    }
+  }
 }
